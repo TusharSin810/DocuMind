@@ -8,7 +8,7 @@ rag.ingest_documents(
 
 response = rag.query(
 
-    "What are Macros in Rust",
+    "What is Ownership in Rust",
 
 )
 
